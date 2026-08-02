@@ -5,7 +5,7 @@ import articles from './articles-data';
 export function ArticlesPage() {
   return (
     <section style={{ padding: '48px 20px', position: 'relative', backgroundColor: '#dddbd3', minHeight: '100vh' }}>
-      <div style={{ maxWidth: 1100, margin: '0 auto', backgroundColor: 'transparent' }}>
+      <div style={{ maxWidth: 1120, margin: '0 auto', backgroundColor: 'transparent' }}>
         <div style={{ position: 'relative', padding: '36px 0 24px', textAlign: 'center' }}>
           <div style={{ position: 'absolute', inset: 0, zIndex: 0, opacity: 0.12 }}>
             <DottedGlowBackground gap={18} radius={2.2} color="rgba(28,26,21,0.6)" glowColor="rgba(150,110,60,0.12)" />
@@ -14,15 +14,15 @@ export function ArticlesPage() {
           <div style={{ position: 'relative', zIndex: 1 }}>
             <h2 style={{
               margin: 0,
-              fontSize: 28,
+              fontSize: 34,
               letterSpacing: '0.01em',
               color: '#1c1a15',
               fontFamily: "'EB Garamond', Georgia, serif",
             }}>
               Articles
             </h2>
-            <p style={{ marginTop: 8, color: '#3a3830', opacity: 0.9, maxWidth: 780, marginLeft: 'auto', marginRight: 'auto' }}>
-              Curated resources and short reads that help students build effective study habits.
+            <p style={{ marginTop: 8, color: '#3a3830', opacity: 0.9, maxWidth: 760, marginLeft: 'auto', marginRight: 'auto', fontSize: 17, lineHeight: 1.6 }}>
+              Articles have been shut down for now due to a new venture in the works. Revamped articles coming soon!
             </p>
           </div>
         </div>
